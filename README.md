@@ -1,24 +1,12 @@
 # vue-demo1
+Vue生命周期和钩子函数
 
-## Project setup
-```
-npm install
-```
+工程化开发和脚手架使用
 
-### Compiles and hot-reloads for development
-```
-npm run serve
-```
+组件化开发思想
 
-### Compiles and minifies for production
-```
-npm run build
-```
+组件注册（全局vs局部）
 
-### Lints and fixes files
-```
-npm run lint
-```
-
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+模块拆分和组件通信基础
+# Completed projects
+小兔鲜购物的静态页面
